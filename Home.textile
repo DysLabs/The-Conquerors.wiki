@@ -1,0 +1,79 @@
+# Packet 0 Login (Serverbound)
+String username
+int protocol version
+
+# Packet 1 Login Success (ClientBound)
+String[] player list
+
+# Packet 2 Login Failure (Clientbound)
+String reason
+
+# Packet 3 Model (Clientbound)
+String model name
+Byte[] model
+
+# Packet 4 Request Model (Serverbound)
+String model name
+
+# Packet 5 Spawn Entity (Clientbound)
+String model
+String material
+String spatialID
+
+# Packet 6 Check Model (Clientbound)
+String model name
+
+# Packet 7 Translate Entity (Clientbound)
+String spatialID
+float x
+float y
+float z
+
+# Packet 8 Scale Entity (Clientbound)
+String spatialID
+float x
+float y
+float z
+
+# Packet 9 Rotate Entity (Clientbound)
+String spatialID
+float x
+float y
+float z
+
+# Packet 10 Player Position (Serverbound)
+float x
+float y
+float z
+
+# Packet 11 Player Look (Serverbound)
+float x
+float y
+float z
+
+# Packet 12 Remove Entity (Clientbound)
+String spatialID
+
+# Packet 13 Player List (Clientbound)
+String[] player names
+
+# Packet 14 Request Window (serverbound)
+String spatialID
+
+# Packet 15 Open Window (clientbound)
+String[] slots
+
+# Packet 16 Disconnect (serverbound)
+
+# Packet 17 Chat (serverbound)
+boolean ally
+String message
+
+# Packet 18 Chat (clientbound)
+String sender
+boolean ally
+String message
+
+# Packet 19 Select Window Slot (serverbound)
+String spatialID
+byte slot
