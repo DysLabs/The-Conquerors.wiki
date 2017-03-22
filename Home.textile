@@ -3,7 +3,7 @@ String username
 int protocol version
 
 * Packet 1 Login Success (ClientBound)
-String[] player list
+String spatialID
 
 * Packet 2 Login Failure (Clientbound)
 String reason
