@@ -77,3 +77,9 @@ String message
 * Packet 19 Select Window Slot (serverbound)
 String spatialID
 byte slot
+
+* Packet 20 Move Units (clientbound)
+String[] spatialID
+float x
+float y
+float z
