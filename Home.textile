@@ -86,4 +86,7 @@ float z
 
 * Packet 21 Set Owner (clientbound)
 String ownerSpatialID
-String sptialID
+String spatialID
+
+* Packet 22 Update Player Data
+in money
