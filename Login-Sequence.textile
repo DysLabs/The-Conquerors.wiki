@@ -1,12 +1,12 @@
-c->S: Packet 0 Login
+C->S: Packet 0 Login
 Login Denied:
-C->S: Packet 2 Login Failure
+S->C: Packet 2 Login Failure
 Login Success:
-C->S: Packet 1 Login Success
-C->S: Packet 13 Player List
-C->S: Packet 6 Check Model
-C->S: Packet 5 Spawn Entity
-C->S: Packet 8 Scale Entity
-C->S: Packet 7 Translate Entity
+S->C: Packet 1 Login Success
+S->C: Packet 13 Player List
+S->C: Packet 6 Check Model
+S->C: Packet 5 Spawn Entity
+S->C: Packet 8 Scale Entity
+S->C: Packet 7 Translate Entity
 
 The client is now considered to be connected to the server.
