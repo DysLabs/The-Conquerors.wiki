@@ -1,3 +1,5 @@
+Everything is Big Endian
+
 * Packet 0 Login (Serverbound)
 String username
 int protocol version
